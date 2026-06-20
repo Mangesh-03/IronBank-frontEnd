@@ -1,0 +1,161 @@
+.dashboard {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 28px;
+  background: var(--navy-900);
+  border-radius: 12px;
+  margin-bottom: 28px;
+}
+
+.navbar h2 {
+  color: var(--white);
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+}
+
+.navbar div {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.navbar span {
+  color: #cbd3e0;
+  font-size: 14px;
+}
+
+.navbar a {
+  color: var(--gold-500);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.navbar button {
+  width: auto;
+  padding: 9px 16px;
+  border: 1px solid #3a3e47;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--white);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.navbar button:hover {
+  background: var(--navy-800);
+}
+
+h3 {
+  color: var(--navy-900);
+  margin-bottom: 16px;
+  font-family: 'Fraunces', serif;
+}
+
+.account-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.account-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+
+.account-number {
+  font-size: 14px;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.account-type {
+  font-size: 11px;
+  color: var(--gold-600);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 6px 0;
+  font-weight: 700;
+}
+
+.account-balance {
+  font-size: 30px;
+  font-weight: 700;
+  margin: 6px 0;
+  color: var(--navy-900);
+}
+
+.status-active { color: var(--success); font-size: 12px; font-weight: 600; }
+.status-inactive { color: var(--danger); font-size: 12px; font-weight: 600; }
+
+.account-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.account-actions a {
+  color: var(--navy-800);
+  font-size: 13px;
+  text-decoration: none;
+  border: 1px solid var(--border);
+  padding: 7px 13px;
+  border-radius: 7px;
+  font-weight: 600;
+}
+
+.account-actions a:hover {
+  border-color: var(--gold-500);
+  color: var(--gold-600);
+}
+
+.create-account {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.create-account h4 {
+  margin-bottom: 14px;
+  color: var(--navy-900);
+  font-weight: 700;
+}
+
+.create-account select {
+  padding: 11px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-dark);
+  margin-right: 10px;
+}
+
+.create-account button {
+  width: auto;
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  background: var(--gold-500);
+  color: var(--navy-900);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.create-account button:hover {
+  background: var(--gold-600);
+}

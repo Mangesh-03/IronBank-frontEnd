@@ -1,0 +1,23 @@
+.transaction-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: var(--shadow);
+}
+
+.transaction-row p {
+  color: var(--text-dark);
+}
+
+.txn-credit { color: var(--success); font-weight: 700; }
+.txn-debit { color: var(--danger); font-weight: 700; }
+
+.txn-time {
+  font-size: 12px;
+  color: var(--text-muted);
+}

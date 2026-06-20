@@ -1,0 +1,107 @@
+.auth-container {
+  max-width: 420px;
+  margin: 70px auto;
+  padding: 40px;
+  background: var(--white);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+}
+
+.auth-container h2 {
+  margin-bottom: 24px;
+  color: var(--navy-900);
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: 26px;
+}
+
+.auth-container p {
+  margin-top: 18px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.auth-container a {
+  color: var(--gold-600);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-container input,
+.auth-container select {
+  padding: 13px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-dark);
+  font-size: 14px;
+  outline: none;
+}
+
+.auth-container input:focus,
+.auth-container select:focus {
+  border-color: var(--gold-500);
+  background: var(--white);
+}
+
+.auth-container input::placeholder {
+  color: #a3a299;
+}
+
+.auth-container button {
+  padding: 13px;
+  border-radius: 8px;
+  border: none;
+  background: var(--gold-500);
+  color: var(--navy-900);
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.auth-container button:hover {
+  background: var(--gold-600);
+}
+
+.auth-container button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Password eye toggle */
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  width: 100%;
+  padding-right: 44px;
+}
+
+.eye-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none !important;
+  border: none;
+  color: var(--text-muted) !important;
+  cursor: pointer;
+  padding: 4px !important;
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+}
+
+.eye-toggle:hover {
+  color: var(--navy-700) !important;
+  background: none !important;
+}
